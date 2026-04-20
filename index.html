@@ -1,1 +1,110 @@
+<!DOCTYPE html>
+<html lang="id" style="font-size: 10px; font-family: Roboto, Arial, sans-serif;">
+<head>
+    <meta charset="UTF-8">
+    <title>YouTube</title>
+    <style>
+        /* MIST CORE CSS - YOUTUBE DARK THEME RECONSTRUCTION */
+        body { margin: 0; background-color: #0f0f0f; color: #fff; -webkit-font-smoothing: antialiased; }
+        
+        /* Header / Masthead */
+        #masthead-container {
+            height: 56px; padding: 0 16px; display: flex; align-items: center;
+            justify-content: space-between; position: fixed; top: 0; width: 100%;
+            background-color: #0f0f0f; z-index: 2000;
+        }
+        
+        .search-box {
+            display: flex; align-items: center; background-color: #121212;
+            border: 1px solid #333; border-radius: 40px; padding: 0 4px 0 16px;
+            width: 100%; max-width: 600px; height: 40px;
+        }
+        
+        .search-input {
+            background: transparent; border: none; color: white; width: 100%;
+            font-size: 16px; outline: none;
+        }
+
+        /* Sidebar Guide */
+        #guide {
+            width: 240px; background-color: #0f0f0f; height: 100vh;
+            position: fixed; top: 56px; left: 0; padding-top: 12px;
+        }
+        
+        .guide-item {
+            height: 40px; display: flex; align-items: center; padding: 0 24px;
+            cursor: pointer; font-size: 14px;
+        }
+        
+        .guide-item:hover { background-color: #272727; border-radius: 10px; margin: 0 12px; }
+
+        /* Video Grid Layout */
+        #content { margin-left: 240px; padding-top: 80px; padding-right: 24px; }
+        
+        .video-grid {
+            display: grid; grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+            gap: 16px; row-gap: 40px;
+        }
+
+        .ytd-rich-item-renderer { cursor: pointer; }
+        
+        .thumbnail-container {
+            width: 100%; aspect-ratio: 16/9; background-color: #272727;
+            border-radius: 12px; overflow: hidden; margin-bottom: 12px;
+        }
+
+        .video-meta { display: flex; gap: 12px; }
+        .channel-avatar {
+            width: 36px; height: 36px; background-color: #333; border-radius: 50%;
+        }
+        
+        .video-title { font-size: 16px; font-weight: 500; line-height: 2.2rem; margin-bottom: 4px; }
+        .video-details { font-size: 14px; color: #aaa; }
+
+    </style>
+</head>
+<body>
+
+    <div id="masthead-container">
+        <div style="display: flex; align-items: center; gap: 16px;">
+            <div style="width: 24px; height: 24px; background: #fff;"></div> <div style="color: red; font-weight: bold; font-size: 20px;">YouTube<sup>ID</sup></div>
+        </div>
+        
+        <div class="search-box">
+            <input type="text" class="search-input" placeholder="Telusuri">
+            <button style="background: #222; border: none; padding: 8px 20px; border-radius: 0 40px 40px 0; color: white;">🔍</button>
+        </div>
+
+        <div style="display: flex; gap: 20px; align-items: center;">
+            <div class="channel-avatar"></div>
+        </div>
+    </div>
+
+    <div id="guide">
+        <div class="guide-item">🏠 Beranda</div>
+        <div class="guide-item">🩳 Shorts</div>
+        <div class="guide-item">📺 Subskripsi</div>
+        <hr style="border: 0.5px solid #333; margin: 12px 0;">
+        <div class="guide-item">🕒 Histori</div>
+        <div class="guide-item">🎵 Musik</div>
+    </div>
+
+    <div id="content">
+        <div class="video-grid">
+            <div class="ytd-rich-item-renderer">
+                <div class="thumbnail-container"></div>
+                <div class="video-meta">
+                    <div class="channel-avatar"></div>
+                    <div>
+                        <div class="video-title">Audit Keamanan Sistem Sandbox v1.0</div>
+                        <div class="video-details">Yanz Developer • 1jt x ditonton • 1 hari yang lalu</div>
+                    </div>
+                </div>
+            </div>
+            
+            </div>
+    </div>
+
+</body>
+</html>
 
